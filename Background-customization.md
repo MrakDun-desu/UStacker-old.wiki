@@ -24,6 +24,12 @@ You can customize your backgrounds separately for each scene. Create a directory
 
 You can also just use single file instead of a directory. In this case, the file will need to be named accordingly (except for extension). If you have both the background file and directory defined, the game will pick one at random - the backgrounds are loading asynchronously and whichever the game picks last will be the one used.
 
+### Examples
+
+Your background pack could look like this. Here, backgrounds from the default folder will be used in every scene except for main menu. In main menu, only the single image will be used.
+
+![image](https://user-images.githubusercontent.com/39689572/173807513-67ba5938-d598-46fd-b186-6a5de3fb7359.png)
+
 ## Supported background formats
 
 Still backgrounds:
