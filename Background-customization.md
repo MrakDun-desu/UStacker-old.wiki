@@ -1,4 +1,4 @@
-To use a background pack, you'll need to create a directory `styleCustomization/backgroundPacks` in the application persistent data path. This directory can also be created and opened from in-game customization settings.
+To use a custom skin, you'll need to create a directory `styleCustomization/backgroundPacks` in the application persistent data path. This directory can also be created and opened from the in-game customization settings.
 
 ## Creating a custom background pack
 
