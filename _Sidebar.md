@@ -2,3 +2,4 @@
 - [Used terms](used-terms)
 - Style customization
   - [Background customization](background-customization)
+  - [Skin customization](skin-customization)
